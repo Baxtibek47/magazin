@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Magazin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <div class="logo">Mega<span>Store</span></div>
+            <div class="cart-box" onclick="toggleCart()">
+                <i class="fas fa-shopping-bag"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="title">Barcha mahsulotlar</h2>
+        <div class="products-grid">
+            <div class="product-item">
+                <img src="https://via.placeholder.com/250x250" alt="Product">
+                <h3>Monitor Samsung G5</h3>
+                <p>3,200,000 so'm</p>
+                <button onclick="addToCart('Monitor Samsung G5', 3200000)">Savatchaga</button>
+            </div>
+            <div class="product-item">
+                <img src="https://via.placeholder.com/250x250" alt="Product">
+                <h3>Klaviatura RGB</h3>
+                <p>450,000 so'm</p>
+                <button onclick="addToCart('Klaviatura RGB', 450000)">Savatchaga</button>
+            </div>
+            <div class="product-item">
+                <img src="https://via.placeholder.com/250x250" alt="Product">
+                <h3>Sichqoncha Gaming</h3>
+                <p>200,000 so'm</p>
+                <button onclick="addToCart('Sichqoncha Gaming', 200000)">Savatchaga</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="toggleCart()">&times;</span>
+            <h2>Sizning savatchangiz</h2>
+            <div id="cart-items"></div>
+            <hr>
+            <p>Umumiy: <span id="total-price">0</span> so'm</p>
+            <button class="checkout-btn">Sotib olish</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
